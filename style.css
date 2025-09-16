@@ -1,0 +1,36 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    /* margin serve a togliere quel bordino intorno alla pagina */
+    /* margin fa parte della prossima lezione ;) */
+}
+
+header {
+    background-image: url("./img/background.jpg");
+    color: white;
+    text-align: center;
+}
+
+/* uso l'ID invece di img per non influenzare le altre immagini */
+#profile-picture {
+    width: 100px;
+}
+
+/* per non lasciare il testo attaccato al bordo dello schermo */
+/* margin fa parte della prossima lezione ;) */
+.spaziatura-sinistra {
+    margin-left: 16px;
+}
+
+/* uso la classe per non influenzare gli altri em */
+.company {
+    font-size: 12px;
+}
+
+.education {
+    font-size: 14px;
+}
+
+footer {
+    font-size: 12px;
+}
